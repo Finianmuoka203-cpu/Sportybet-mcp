@@ -319,7 +319,7 @@ export async function sportybetBookBet(
       odds: l.outcome.odds,
     })),
   };
-  logger.info({ tool: "sportybet_book_bet", success: true, bookingCode: booking.shareCode, legs: booking.legs.length });
+  logger.info({ tool: "sportybet_book_bet", success: true, legs: booking.legs.length });
   return ok(result);
 }
 
@@ -347,6 +347,6 @@ export async function sportybetGetBookingStatus(
       odds: l.outcome.odds,
     })),
   };
-  logger.info({ tool: "sportybet_get_booking_status", success: true, bookingCode: args.bookingCode });
+  logger.info({ tool: "sportybet_get_booking_status", success: true });
   return ok(result);
 }
